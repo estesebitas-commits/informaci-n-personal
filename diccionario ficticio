@@ -1,0 +1,12 @@
+"C:\Program Files\Python313\python.exe" "C:/Program Files/JetBrains/PyCharm 2025.2.2/plugins/python-ce/helpers/pydev/pydevconsole.py" --mode=client --host=127.0.0.1 --port=50887 
+import sys; print('Python %s on %s' % (sys.version, sys.platform))
+sys.path.extend(['D:\\Administrador\\Descargas'])
+PyDev console: starting.
+Python 3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)] on win32
+>>> runfile('D:\\Administrador\\Descargas\\informacion_personal.py', wdir='D:\\Administrador\\Descargas')
+{
+    "nombre": "Alvarez Esteban",
+    "ciudad": "Barcelona",
+    "profesion": "Desarrollador de Software",
+    "telefono": "123-456-7890"
+}
